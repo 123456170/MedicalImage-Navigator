@@ -1,0 +1,17 @@
+# MedicalImage Navigator — core runtime (intentionally unpinned)
+streamlit
+numpy
+pandas
+scipy
+scikit-image
+matplotlib
+plotly
+pillow
+nibabel
+pydicom
+
+# Optional — MONAI deep-learning path.
+# The app auto-detects these; classical research baselines run without them.
+# Uncomment to enable MONAI transforms + optional pretrained bundle inference.
+# monai
+# torch
